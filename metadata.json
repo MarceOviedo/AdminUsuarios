@@ -1,0 +1,5 @@
+{
+  "name": "Billing Permissions System",
+  "description": "A web application to manage user profiles, permissions, and system activity for a billing system. It provides a clear interface for viewing roles, user assignments, and auditing system access.",
+  "requestFramePermissions": []
+}
